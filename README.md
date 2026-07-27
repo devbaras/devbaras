@@ -1,10 +1,11 @@
 ## Andreas Barås
 
-Jag jobbar med teater. Skriver pjäserna, regisserar dem och står på scenen i dem, oftast
-allt tre i samma produktion, för det finns ingen annan som gör det.
+Jag jobbar med teater, fotbollstränare och systemadmin. Skriver pjäser, regisserar dem och
+står på scenen, oftast allt tre i samma produktion.
 
 Koda har jag aldrig lärt mig ordentligt. Jag bygger grejer jag själv vill ha och googlar
-resten. Det mesta här är på svenska.
+resten. Det mesta här är på svenska. Jag är en nörd som gillar att lösa problem jag själv
+stöter på och för att hjälpa andra.
 
 ### Rådet
 
@@ -15,13 +16,13 @@ tjuriga) röster vänder och vrider på din fråga och landar i en dom. Skriv in
 på, så får du femton perspektiv på en gång och ett tydligt svar. Gratis, anonymt och utan en
 enda reklam.
 
-Det tekniska då. Rösterna körs på nio olika modellfamiljer i stället för en, för kör man
+Det tekniska då? Rösterna körs på nio olika modellfamiljer i stället för en, för kör man
 femton personligheter på samma modell börjar de låta likadant efter ett par meningar och då
 är hela panelen meningslös. Först svarar alla var för sig utan att veta om varandra. Sedan
 får de läsa vad de andra tyckte och gå en runda till, och det är där någon byter fot.
 
 Hela appen är en enda Cloudflare Worker. Ingen server, ingen databas, inget ramverk och
-inget byggsteg. Den kostar mig fem dollar i månaden.
+inget byggsteg.
 
 Koden ligger öppen i [radet-web](https://github.com/devbaras/radet-web).
 
@@ -38,6 +39,6 @@ kom fram till, hör av dig om det är intressant.
 Sedan finns det ett par verktyg för value betting, en portföljsajt och diverse halvfärdigt
 som förmodligen förblir halvfärdigt.
 
-### Hör av dig
+### Hör av dig om du vill
 
 andreas@andreasbaras.com
